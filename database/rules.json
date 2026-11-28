@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "CR-01",
     "title": "Fortune's Child",
@@ -39,7 +39,7 @@
     "id": "CR-07",
     "title": "Eyebrow Piercing of Confidence",
     "status": "Verified Campaign Rule",
-    "text": "- **Status:** Verified Campaign Rule - **Item type:** Artifact and Demidius's **legendary item**. - **Base effect:** **+4 luck bonus** to Intelligence, Wisdom, and Charisma. - **After CR-01 and CR-02:** **+6 luck bonus** to all three mental ability scores. - **Additional effect:** Increases the DC of Fatal Flaws by **5**. - **Build consequences:** Raises oracle DCs, bonus spells, Charisma-based features and skills, Leadership, and Seven-Pipped Gem uses."
+    "text": "- **Status:** Verified Campaign Rule - **Item type:** Artifact and Demidius's **legendary item**. - **Base effect:** **+6 luck bonus** to Intelligence, Wisdom, and Charisma. - **After CR-01 and CR-02:** **+8 luck bonus** to all three mental ability scores. - **Additional effect:** Increases the DC of Fatal Flaws by **5**. - **Build consequences:** Raises oracle DCs, bonus spells, Charisma-based features and skills, Leadership, and Seven-Pipped Gem uses."
   },
   {
     "id": "CR-08",
@@ -226,6 +226,17 @@
     "title": "Perception is always a class skill",
     "status": "Verified Campaign Rule",
     "text": "Perception is a class skill for every character regardless of class, archetype, race, or multiclass combination. A character with at least 1 rank in Perception receives the normal +3 trained class-skill bonus."
+  },
+  {
+    "id": "CR-39",
+    "title": "Sacred, luck, and insight bonus pricing",
+    "status": "Verified Campaign Rule",
+    "text": "The cost of crafting a magic item providing a sacred bonus is 3 times the normal price. An item with a luck bonus or insight bonus is 5 times the normal price."
+  },
+  {
+    "id": "CR-40",
+    "title": "Aristea's magic-item crafting cost",
+    "status": "Verified Campaign Rule",
+    "text": "Aristea can make magic items at 32% of cost. The price basis and interaction with CR-39's bonus-type multipliers have not yet been specified."
   }
 ]
-

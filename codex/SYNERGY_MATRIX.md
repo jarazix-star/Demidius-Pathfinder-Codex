@@ -22,7 +22,7 @@
 | Make Your Own Luck | Converts competence/insight/morale; converted value gains +2 | CR-04 | Printed option + Verified Campaign Rule |
 | Seven-Pipped Gem | +10 any d20, +19 Gambling/Sleight of Hand at 17 HD | CR-05 | Verified Campaign Rule |
 | Luckstone | Permanent +3 on covered rolls/checks | CR-06 | Verified Campaign Rule |
-| Eyebrow Piercing of Confidence | +6 luck to all mental ability scores; legendary item | CR-07 | Verified Campaign Rule |
+| Eyebrow Piercing of Confidence | +8 luck to all mental ability scores; legendary item | CR-07 | Verified Campaign Rule |
 | Invoke Deity (Luck) | All-day luck package via Ring of Continuation | CR-08 | Campaign use verified; source audit pending |
 | Inexplicable Luck (Mythic) | Large emergency d20 bonus | Printed source | Verified - focused extraction |
 | Bound by Honor | Additional mythic-power fuel | Vow choice | Verified - complete; GM Review |
@@ -62,7 +62,7 @@
 
 | Component | Contribution | Rules dependency | Verification |
 |---|---|---|---|
-| Eyebrow Piercing of Confidence | +6 Charisma score, ordinarily +3 to the modifier | CR-07 | Verified Campaign Rule |
+| Eyebrow Piercing of Confidence | +8 Charisma score, ordinarily +4 to the modifier | CR-07 | Verified Campaign Rule |
 | Steadfast Personality | Full Charisma modifier to every Will save | CR-15 | Verified Campaign Rule |
 | Seven-Pipped Gem | Uses/day equal Charisma bonus | CR-05 | Verified Campaign Rule |
 | Leadership | Charisma increases Leadership score | CR-12 | Verified Campaign Rule |

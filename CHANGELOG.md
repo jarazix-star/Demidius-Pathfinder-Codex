@@ -1,5 +1,25 @@
 ﻿# Change Log
 
+## 2026-11-23 - Upgrade Demidius's eyebrow piercing
+
+- Recorded Aristea's completed +4 to +6 upgrade for all three mental ability
+  luck bonuses at the confirmed 48,000 gp cost, paid by Demidius. His recorded
+  gold subtotal is 246,260 gp; combined holdings are 539,890 gp.
+- Updated the item and dependent rules: Fortune's Child and Fate's Favored
+  raise the upgraded bonuses to +8. Hero Lab implementation remains pending.
+
+## 2026-11-23 - Aristea's current crafting cost
+
+- Recorded CR-40 and Aristea's character records: she can make magic items
+  at 32% of cost. The price basis and interaction with bonus-type pricing
+  remain unspecified.
+
+## 2026-11-23 - Magic-item bonus crafting prices
+
+- Added verified campaign rule CR-39: sacred-bonus magic items cost 3 times
+  the normal price to craft; luck- or insight-bonus items cost 5 times the
+  normal price. Synchronized the Wiki and canonical rules records.
+
 ## 2026-09-26 - Apollo's resurrection and Hermes's reward
 
 - Recorded that Demidius blew the Horn of Resnik to bring Apollo back from

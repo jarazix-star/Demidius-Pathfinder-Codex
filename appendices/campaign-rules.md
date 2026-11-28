@@ -1,8 +1,8 @@
 ---
 title: Campaign Rules Appendix
-version: 3.2.1
+version: 3.2.2
 status: canonical
-last_updated: 2026-07-28
+last_updated: 2026-11-23
 ---
 
 # Campaign Rules Appendix
@@ -66,8 +66,8 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 
 - **Status:** Verified Campaign Rule
 - **Item type:** Artifact and Demidius's **legendary item**.
-- **Base effect:** **+4 luck bonus** to Intelligence, Wisdom, and Charisma.
-- **After CR-01 and CR-02:** **+6 luck bonus** to all three mental ability scores.
+- **Base effect:** **+6 luck bonus** to Intelligence, Wisdom, and Charisma.
+- **After CR-01 and CR-02:** **+8 luck bonus** to all three mental ability scores.
 - **Additional effect:** Increases the DC of Fatal Flaws by **5**.
 - **Build consequences:** Raises oracle DCs, bonus spells, Charisma-based features and skills, Leadership, and Seven-Pipped Gem uses.
 
@@ -305,6 +305,21 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 - **Application:** A character with at least 1 rank in Perception receives the normal +3 trained class-skill bonus. This changes only whether Perception is a class skill; ranks, ability modifiers, and other bonuses are calculated normally.
 - **Hero Lab:** Implemented as a global campaign mechanic that assigns the `ClassSkill.skPercep` tag to every hero.
 
+## Magic-item crafting costs
+
+### CR-39 — Sacred, luck, and insight bonus pricing
+
+- **Status:** Verified Campaign Rule
+- **Ruling:** The cost of crafting a magic item providing a **sacred bonus** is **3× the normal price**. An item with a **luck bonus** or **insight bonus** is **5× the normal price**.
+- **Source:** Player-confirmed campaign ruling, 2026-11-23.
+
+### CR-40 — Aristea's magic-item crafting cost
+
+- **Status:** Verified Campaign Rule
+- **Ruling:** Aristea can make magic items at **32% of cost**.
+- **Source:** Player-confirmed current capability, 2026-11-23.
+- **Calculation boundary:** Whether the percentage refers to market price or ordinary crafting cost, and its interaction with CR-39's bonus-type multipliers, have not yet been specified.
+
 ## Dependency map
 
 | Rule | Primary dependents |
@@ -341,6 +356,8 @@ This appendix is the canonical source for rulings used throughout **The Arrival*
 | CR-36 | Ship upgrades, cargo capacity, supplies, and fleet logistics |
 | CR-37 | Aphrodite enchantment specialization and immunity-bypass analysis |
 | CR-38 | Character skill totals, Perception checks, class-skill validation, and Hero Lab portfolios |
+| CR-39 | Magic-item crafting and sacred, luck, or insight bonus pricing |
+| CR-40 | Aristea's magic-item crafting and party crafting budgets |
 
 ## Change control
 
